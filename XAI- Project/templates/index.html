@@ -1,74 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <title>RAS Decision AI</title>
+
+<!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- CSS -->
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
 
+<!-- NAVBAR -->
 <nav class="navbar">
     <h2>RAS AI</h2>
     <ul>
         <li>Home</li>
         <li>Features</li>
+        <li>Contact</li>
     </ul>
 </nav>
 
+<!-- HERO SECTION -->
 <section class="hero">
+
     <div class="left">
         <h1>RAS Decision AI</h1>
-        <p>Explainable AI for transparent decisions</p>
-        <button onclick="window.location.href='/login'">Get Started</button>
+
+        <p class="tag">⚡ Explainable AI for Transparent Decisions</p>
+        <p class="desc">
+            Understand WHY AI makes decisions with real-time SHAP explanations.
+        </p>
+
+        <button onclick="window.location.href='/login'">
+            🚀 Get Started
+        </button>
     </div>
-</section>
-<!-- ABOUT -->
-<section class="about">
-    <h2>💡 About RAS AI</h2>
-    <p>
-        RAS Decision AI is an Explainable AI system that helps users understand
-        loan approval decisions. Instead of just giving results, it explains WHY
-        a decision was made using machine learning and SHAP.
-    </p>
+
+    <div class="right">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="AI Illustration">
+    </div>
+
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="how">
-    <h2>⚙️ How It Works</h2>
+<!-- FEATURES SECTION -->
+<section class="features">
 
-    <div class="steps">
+    <h2>🚀 Features</h2>
 
-        <div class="step">
-            <h3>1️⃣ Enter Data</h3>
-            <p>Provide income, loan amount, credit score, experience</p>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Explainable AI</h3>
+            <p>Understand predictions using SHAP visual explanations.</p>
         </div>
 
-        <div class="step">
-            <h3>2️⃣ AI Prediction</h3>
-            <p>Model predicts approval or rejection instantly</p>
+        <div class="card">
+            <h3>Smart Predictions</h3>
+            <p>Accurate ML-based loan approval system.</p>
         </div>
 
-        <div class="step">
-            <h3>3️⃣ Explanation</h3>
-            <p>SHAP shows why the decision was made</p>
+        <div class="card">
+            <h3>Transparency</h3>
+            <p>Clear and interpretable AI decision-making.</p>
         </div>
 
     </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact">
-    <h2>📩 Contact</h2>
-
-    <form>
-        <input type="text" placeholder="Your Name">
-        <input type="email" placeholder="Your Email">
-        <textarea placeholder="Your Message"></textarea>
-        <button type="submit">Send</button>
-    </form>
 
 </section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 RAS AI | Built with Explainable AI</p>
+</footer>
+
 </body>
 </html>
