@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>RAS Decision AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>RAS AI</h2>
+    <ul>
+        <li>Home</li>
+        <li>Features</li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="left">
+        <h1>RAS Decision AI</h1>
+        <p>Explainable AI for transparent decisions</p>
+        <button onclick="window.location.href='/login'">Get Started</button>
+    </div>
+</section>
+<!-- ABOUT -->
+<section class="about">
+    <h2>💡 About RAS AI</h2>
+    <p>
+        RAS Decision AI is an Explainable AI system that helps users understand
+        loan approval decisions. Instead of just giving results, it explains WHY
+        a decision was made using machine learning and SHAP.
+    </p>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+    <h2>⚙️ How It Works</h2>
+
+    <div class="steps">
+
+        <div class="step">
+            <h3>1️⃣ Enter Data</h3>
+            <p>Provide income, loan amount, credit score, experience</p>
+        </div>
+
+        <div class="step">
+            <h3>2️⃣ AI Prediction</h3>
+            <p>Model predicts approval or rejection instantly</p>
+        </div>
+
+        <div class="step">
+            <h3>3️⃣ Explanation</h3>
+            <p>SHAP shows why the decision was made</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>📩 Contact</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+</section>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<div class="dashboard-card">
+<h1>AI Dashboard</h1>
+
+<input id="income" placeholder="Income">
+<input id="loan" placeholder="Loan">
+<input id="credit" placeholder="Credit Score">
+<input id="exp" placeholder="Experience">
+
+<button onclick="predict()">Predict</button>
+
+<h3 id="result"></h3>
+</div>
+
+<div class="chart-card">
+<canvas id="chart"></canvas>
+</div>
+
+</div>
+
+<script>
+let chart;
+
+async function predict(){
+    const data = {
+        Income: Number(income.value),
+        LoanAmount: Number(loan.value),
+        CreditScore: Number(credit.value),
+        Experience: Number(exp.value)
+    };
+
+    const res = await fetch("/predict", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify(data)
+    });
+
+    const r = await res.json();
+
+    result.innerText = r.prediction == 1 ? "Approved" : "Rejected";
+
+    if(chart) chart.destroy();
+
+    chart = new Chart(document.getElementById("chart"), {
+        type: "bar",
+        data: {
+            labels: r.features,
+            datasets: [{ data: r.shap }]
+        }
+    });
+}
+</script>
+
+</body>
+</html>
